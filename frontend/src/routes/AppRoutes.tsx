@@ -202,16 +202,18 @@ const AppRoutes: React.FC = () => {
         element={user ? <Navigate to="/home" /> : <AuthPage />}
       /> */}
 
-    <Route
+
+{/* Commented for Sneka  */}
+    {/* <Route
   path="/"
   element={
     user
       ? <Navigate to="/home" replace />
       : <Navigate to="/nutrition" replace />
   }
-/>
+/> */}
 
-      {/* <Route path="/login" element={<Navigate to="/" />} /> */}
+      <Route path="/login" element={<Navigate to="/" />} />
 
       <Route
   path="/login"

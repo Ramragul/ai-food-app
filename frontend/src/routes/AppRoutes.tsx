@@ -197,10 +197,10 @@ const AppRoutes: React.FC = () => {
     <Routes>
 
       {/* 🔓 PUBLIC */}
-      {/* <Route
+      <Route
         path="/"
         element={user ? <Navigate to="/home" /> : <AuthPage />}
-      /> */}
+      />
 
 
 {/* Commented for Sneka  */}
@@ -213,7 +213,7 @@ const AppRoutes: React.FC = () => {
   }
 /> */}
 
-      <Route path="/login" element={<Navigate to="/" />} />
+      {/* <Route path="/login" element={<Navigate to="/" />} /> */}
 
       <Route
   path="/login"

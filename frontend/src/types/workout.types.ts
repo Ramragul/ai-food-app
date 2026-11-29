@@ -245,12 +245,22 @@ export interface WorkoutTemplateFilters {
   isActive?: boolean;
 }
 
+// export interface ExerciseFilters {
+//   search?: string;
+//   muscleGroupId?: number;
+//   equipmentId?: number;
+//   environment?: WorkoutEnvironment;
+//   trackingType?: WorkoutTrackingType;
+//   active?: boolean;
+// }
+
 export interface ExerciseFilters {
   search?: string;
   muscleGroupId?: number;
   equipmentId?: number;
   environment?: WorkoutEnvironment;
   trackingType?: WorkoutTrackingType;
+  difficulty?: string;
   active?: boolean;
 }
 

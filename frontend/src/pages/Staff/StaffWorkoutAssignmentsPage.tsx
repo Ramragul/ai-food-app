@@ -926,13 +926,20 @@ const StaffWorkoutAssignmentsPage = () => {
       return;
     }
 
+    // commented for build
+
+    // const templateName =
+    //   assignment.workout_name ??
+    //   assignment.template_name ??
+    //   `Workout #${
+    //     assignment.workout_template_id ??
+    //     assignment.workoutTemplateId
+    //   }`;
+
     const templateName =
-      assignment.workout_name ??
-      assignment.template_name ??
-      `Workout #${
-        assignment.workout_template_id ??
-        assignment.workoutTemplateId
-      }`;
+  assignment.workout_name ??
+  assignment.template_name ??
+  `Workout #${assignment.workout_template_id}`;
 
     try {
       setDeletingId(assignment.id);
@@ -1055,13 +1062,20 @@ const StaffWorkoutAssignmentsPage = () => {
           const assignment =
             confirmAction.assignment;
 
-          const templateName =
-            assignment.workout_name ??
-            assignment.template_name ??
-            `Workout #${
-              assignment.workout_template_id ??
-              assignment.workoutTemplateId
-            }`;
+            // build fix
+
+          // const templateName =
+          //   assignment.workout_name ??
+          //   assignment.template_name ??
+          //   `Workout #${
+          //     assignment.workout_template_id ??
+          //     assignment.workoutTemplateId
+          //   }`;
+
+            const templateName =
+  assignment.workout_name ??
+  assignment.template_name ??
+  `Workout #${assignment.workout_template_id}`;
 
           return (
             <>

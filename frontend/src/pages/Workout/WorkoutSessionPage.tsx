@@ -649,15 +649,15 @@ const WorkoutSessionPage = () => {
     return Number.isInteger(numeric) && numeric > 0 ? numeric : null;
   };
 
-  const isUsableSession = (value: any): value is WorkoutSession => {
-    return Boolean(
-      value &&
-        Number.isInteger(Number(value.id)) &&
-        Number(value.id) > 0 &&
-        value.assignment &&
-        Array.isArray(value.assignment.exercises)
-    );
-  };
+  // const isUsableSession = (value: any): value is WorkoutSession => {
+  //   return Boolean(
+  //     value &&
+  //       Number.isInteger(Number(value.id)) &&
+  //       Number(value.id) > 0 &&
+  //       value.assignment &&
+  //       Array.isArray(value.assignment.exercises)
+  //   );
+  // };
 
   const load = useCallback(async () => {
     if (initializedRef.current) return;
@@ -715,7 +715,7 @@ const WorkoutSessionPage = () => {
           because the API can return a truthy object without that property.
         */
         if (activeAssignmentId !== null) {
-          if (activeAssignmentId === id) {
+          if (activeAssignmentId === id && active) {
             /*
               Same workout is already active — resume it.
               Use the active response directly, just like the old page.
@@ -816,7 +816,7 @@ const WorkoutSessionPage = () => {
                 }
               );
 
-              if (activeAfterStartAssignmentId === id) {
+              if (activeAfterStartAssignmentId === id && activeAfterStartFailure) {
                 applySession(activeAfterStartFailure);
                 return;
               }

@@ -129,7 +129,6 @@ import {
   Skeleton,
   SimpleGrid,
   Text,
-  VStack,
   useDisclosure,
   useToast,
 } from "@chakra-ui/react";

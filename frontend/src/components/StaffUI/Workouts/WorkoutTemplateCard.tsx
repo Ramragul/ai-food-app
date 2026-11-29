@@ -1119,7 +1119,7 @@ import {
   Tag,
   Text,
   Tooltip,
-  VStack,
+
 } from "@chakra-ui/react";
 
 import {

@@ -1029,7 +1029,6 @@ import {
   HStack,
   Icon,
   Image,
-  SimpleGrid,
   Skeleton,
   Text,
   VStack,

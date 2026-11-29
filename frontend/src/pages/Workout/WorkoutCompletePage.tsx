@@ -102,7 +102,6 @@ import {
 } from "@chakra-ui/react";
 import {
   FiArrowLeft,
-  FiArrowRight,
   FiCheck,
   FiClock,
   FiCoffee,

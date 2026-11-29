@@ -1153,7 +1153,6 @@ import {
   FiActivity,
   FiArrowRight,
   FiCalendar,
-  FiCheck,
   FiClock,
   FiHeart,
   FiLayers,

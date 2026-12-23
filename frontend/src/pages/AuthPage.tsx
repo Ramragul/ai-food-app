@@ -977,7 +977,7 @@ const AuthPage = () => {
   mobile: "",
   email: "",
   date_of_birth: "",
-  age_range: "18-25",
+  age_range: "",
   gender: "Male",
   goal: "LOSS",
   password: "",

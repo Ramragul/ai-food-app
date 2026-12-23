@@ -10,6 +10,7 @@ export const signupService = async (data) => {
     nickname,
     mobile,
     email,
+    date_of_birth,
     age_range,
     gender,
     goal,
@@ -20,10 +21,10 @@ export const signupService = async (data) => {
 
   const result = await pool.query(
     `INSERT INTO users 
-    (name, nickname, mobile, email, age_range, gender, goal, password)
-    VALUES ($1,$2,$3,$4,$5,$6,$7,$8)
+    (name, nickname, mobile, email, date_of_birth, age_range, gender, goal, password)
+    VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9)
     RETURNING id, name, nickname`,
-    [name, nickname, mobile, email, age_range, gender, goal, hashed]
+    [name, nickname, mobile, email, date_of_birth, age_range, gender, goal, hashed]
   );
 
   const user = result.rows[0];

@@ -1441,7 +1441,8 @@ useEffect(() => {
     {/* ✅ STEP 3 */}
     {step === 3 && (
       <>
-  <Text>Date of Birth</Text>
+  {/* <Text>Date of Birth</Text> */}
+  <Text>Tell us about you</Text>
 
 <Input
   type="date"
@@ -1457,8 +1458,8 @@ useEffect(() => {
   }
 />
 
-        <Text>Tell us about you</Text>
-<Menu placement="top-start" gutter={8}>
+        {/* <Text>Tell us about you</Text> */}
+{/* <Menu placement="top-start" gutter={8}>
   <MenuButton
     as={Button}
     w="100%"
@@ -1534,7 +1535,7 @@ useEffect(() => {
       </MenuItem>
     ))}
   </MenuList>
-</Menu>
+</Menu> */}
 <Menu placement="top-start" gutter={8}>
   <MenuButton
     as={Button}
